@@ -1,0 +1,253 @@
+<html lang="en">
+<!DOCTYPE html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NESTOR ANALYST</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #080d0a;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #101b13;
+    padding: 20px;
+    border-bottom: 2px solid #00e676;
+}
+
+header h1 {
+    color: #00e676;
+    margin: 0;
+}
+
+header p {
+    color: #aaa;
+    font-size: 13px;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 210px;
+    background: #101b13;
+    padding: 20px;
+}
+
+.sidebar h3 {
+    color: #00e676;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 13px 5px;
+    border-bottom: 1px solid #26372b;
+}
+
+.sidebar a:hover {
+    color: #00e676;
+}
+
+main {
+    flex: 1;
+    padding: 20px;
+    min-width: 0;
+}
+
+.welcome {
+    background: #14251a;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.welcome h2 {
+    color: #00e676;
+}
+
+.section-title {
+    color: #00e676;
+    margin-top: 25px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #14251a;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 4px solid #00e676;
+}
+
+.card h3 {
+    color: #00e676;
+}
+
+select {
+    background: #14251a;
+    color: white;
+    padding: 12px;
+    border: 1px solid #00e676;
+    border-radius: 5px;
+    width: 100%;
+    max-width: 350px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #888;
+}
+
+@media(max-width: 650px) {
+    .container {
+        display: block;
+    }
+
+    .sidebar {
+        width: 100%;
+        display: flex;
+        overflow-x: auto;
+        padding: 8px;
+    }
+
+    .sidebar h3 {
+        display: none;
+    }
+
+    .sidebar a {
+        white-space: nowrap;
+        padding: 12px;
+        border: none;
+    }
+
+    main {
+        padding: 12px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>NESTOR ANALYST</h1>
+    <p>DATA-DRIVEN FOOTBALL PREDICTIONS & ANALYSIS</p>
+</header>
+
+<div class="container">
+
+<aside class="sidebar">
+    <h3>MAIN MENU</h3>
+    <a href="#home">Home</a>
+    <a href="#matches">Matches</a>
+    <a href="#leagues">Leagues</a>
+    <a href="#predictions">Predictions</a>
+    <a href="#statistics">Statistics</a>
+    <a href="#results">Results</a>
+</aside>
+
+<main>
+
+<section class="welcome" id="home">
+    <h2>Welcome to Nestor Analyst</h2>
+    <p>Your destination for football statistics,
+    match analysis and mathematical predictions.</p>
+</section>
+
+<h2 class="section-title" id="leagues">SELECT COMPETITION</h2>
+
+<select id="league">
+    <option>English Premier League</option>
+    <option>Spanish La Liga</option>
+    <option>Italian Serie A</option>
+    <option>German Bundesliga</option>
+    <option>French Ligue 1</option>
+    <option>UEFA Champions League</option>
+    <option>UEFA Europa League</option>
+    <option>Nigerian Professional Football League</option>
+</select>
+
+<h2 class="section-title" id="matches">MATCH CENTRE</h2>
+
+          </div>  </div>
+
+    <div class="card">
+       <h3>Today's Matches</h3> 
+        <p id="todayMatches">Loading today's matches...</p>
+    </p>
+
+    <div class="card">
+        <h3>Recent Results</h3>
+        <p id="recentResults">Loading recent results...</p>
+    </div>
+</div>
+
+<h2 class="section-title" id="predictions">PREDICTION CENTRE</h2>
+
+<div class="grid">
+    <div class="card">
+        <h3>Match Outcome</h3>
+        <p>Estimated home win, draw and away win probabilities.</p>
+    </div>
+
+    <div class="card">
+        <h3>Goal Analysis</h3>
+        <p>Estimated goal probabilities based on team statistics.</p>
+    </div>
+
+    <div class="card">
+        <h3>Correct Score</h3>
+        <p>Mathematical score projections.</p>
+    </div>
+</div>
+
+<h2 class="section-title" id="statistics">TEAM STATISTICS</h2>
+
+<div class="grid">
+    <div class="card">
+        <h3>Team Form</h3>
+        <p>Recent team performances.</p>
+    </div>
+
+    <div class="card">
+        <h3>Goals Statistics</h3>
+        <p>Goals scored and conceded.</p>
+    </div>
+
+    <div class="card">
+        <h3>Head-to-Head</h3>
+        <p>Historical meetings between teams.</p>
+    </div>
+</div>
+
+<div class="card" id="results">
+    <h3>Prediction Performance</h3>
+    <p>Historical prediction accuracy will be displayed here.</p>
+</div>
+
+<footer>
+    <p>© 2026 NESTOR ANALYST</p>
+    <p>Football Statistics and Analysis Platform</p>
+</footer>
+
+</main
+<script src="script.js"></script>
+</body>
+</html>
